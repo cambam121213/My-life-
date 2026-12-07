@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal page about scuba diving, Cozumel, and favorite senior-trip memories.">
+    <title>Life of a Scubadiver</title>
+    <link rel="stylesheet" href="../css/fromscratch.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <a class="site-brand" href="#top">Ocean Days</a>
+        <nav class="site-nav" aria-label="Page navigation">
+            <a href="#adventures">My dive trip</a>
+            <a href="#memories">Besties</a>
+            <a href="#video">Dive video</a>
+            <a href="#weather">Cozumel weather</a>
+            <a href="webapp.html">Tic-Tac-Toe</a>
+            <a href="../index.html">My Life</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-copy">
+                <p class="eyebrow">A little look below sea level</p>
+                <h1 class="bubble-title" id="page-title">Life of a Scubadiver</h1>
+                <p class="hero-intro">Clear blue water, new adventures, and memories with my besties - this is why I love scuba diving.</p>
+                <a class="button" href="#adventures">Explore my dive story</a>
+            </div>
+            <div class="hero-photo">
+                <img src="../assets/img/boat.jpg" alt="The boat that took us out onto the blue water in Cozumel">
+                <p class="photo-caption">The boat ride out was the start of an unforgettable day.</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="adventures" aria-labelledby="adventures-title">
+            <div class="section-heading">
+                <p class="eyebrow">One unforgettable trip</p>
+                <h2 id="adventures-title">Scuba diving in Cozumel, Mexico</h2>
+                <p>I got to explore the underwater world on my senior trip. It was an amazing experience, and I already have another adventure in mind.</p>
+            </div>
+
+            <div class="adventure-grid">
+                <div class="content-card trip-notes">
+                    <h3>My dive highlights</h3>
+                    <ol>
+                        <li>
+                            My senior trip
+                            <ul>
+                                <li>I went scuba diving in Cozumel, Mexico.</li>
+                                <li>I loved seeing the beautiful blue water and exploring below the surface.</li>
+                            </ul>
+                        </li>
+                        <li>
+                            My next adventure
+                            <ul>
+                                <li>I want to try shark-cage diving someday.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+
+                <figure class="content-card dive-photo">
+                    <img src="../assets/img/scubadiving.jpg" alt="A scuba diver exploring clear turquoise water">
+                    <figcaption>Being underwater made the whole trip feel like a new world.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="content-section memories-section" id="memories" aria-labelledby="memories-title">
+            <div class="memory-card">
+                <img src="../assets/img/me%20and%20bay.jpg" alt="Me and Bay scuba diving together underwater">
+                <div class="memory-copy">
+                    <p class="eyebrow">Besties below the surface</p>
+                    <h2 id="memories-title">Me and Bay</h2>
+                    <p>Besties, 2023! Getting to share a senior-trip adventure made this memory even more special.</p>
+                    <ul>
+                        <li>Senior trip</li>
+                        <li>Besties, 2023</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section embed-section" id="video" aria-labelledby="video-title">
+            <div class="section-heading">
+                <p class="eyebrow">A peek under the waves</p>
+                <h2 id="video-title">Scuba diving with the fish</h2>
+                <p>Watch a scuba dive in Bonaire and see the colorful underwater world.</p>
+            </div>
+            <div class="embed-frame video-frame">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/OdVVVVfqYhA?rel=0"
+                    title="Scuba diving in Bonaire among coral and reef fish"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="content-section weather-section" id="weather" aria-labelledby="weather-title">
+            <div class="section-heading">
+                <p class="eyebrow">Plan your next dive</p>
+                <h2 id="weather-title">Cozumel weather and dive timing</h2>
+                <p>Check the live forecast around Cozumel before choosing a dive day. Wind and rain can affect boat trips and visibility, so check again as your trip gets closer.</p>
+            </div>
+
+            <p class="weather-note">For a dive day, look for light winds and little rain in the local forecast, then check again closer to your trip. The Atlantic hurricane season runs from June 1 through November 30; if you travel during that time, check the <a href="https://www.nhc.noaa.gov/climo/">National Hurricane Center outlook</a> and local advisories.</p>
+
+            <div class="weather-grid">
+                <div class="weather-panel">
+                    <h3>Live forecast near Cozumel</h3>
+                    <p>Use the map controls to explore wind, rain, and other forecast layers.</p>
+                    <div class="embed-frame weather-frame">
+                        <iframe
+                            src="https://embed.windy.com/embed2.html?lat=20.51&amp;lon=-86.95&amp;detailLat=20.51&amp;detailLon=-86.95&amp;width=800&amp;height=500&amp;zoom=8&amp;level=surface&amp;overlay=wind&amp;product=ecmwf&amp;menu=&amp;message=true&amp;marker=true&amp;calendar=now&amp;pressure=true&amp;type=map&amp;location=coordinates&amp;detail=&amp;metricWind=default&amp;metricTemp=default"
+                            title="Interactive Windy.com weather forecast centered on Cozumel, Mexico"
+                            loading="lazy"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="weather-panel">
+                    <h3>Interactive Tableau weather graph</h3>
+                    <p>This Tableau story shows historical U.S. weather-station data. It is an interactive weather-chart example, not a Cozumel forecast; use the map for local conditions.</p>
+                    <div class="embed-frame tableau-frame">
+                        <iframe
+                            src="https://public.tableau.com/views/Weather_Good/WeatherStory?:embed=y&amp;:showVizHome=no&amp;:display_count=y"
+                            title="Interactive Tableau story visualizing historical weather data"
+                            loading="lazy"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a href="../index.html">Back to the main page</a>
+        <a href="#top">Back to the top</a>
+    </footer>
+</body>
+</html>

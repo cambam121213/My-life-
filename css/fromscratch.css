@@ -1,0 +1,367 @@
+:root {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #123d53;
+    background: #e8faff;
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+    background:
+        radial-gradient(circle, rgba(255, 255, 255, 0.68) 0 3px, transparent 4px) 0 0 / 58px 58px,
+        linear-gradient(145deg, #e8faff, #c8efff);
+}
+
+a {
+    color: #075d8c;
+    font-weight: 700;
+}
+
+a:focus-visible {
+    outline: 3px solid #ffbd59;
+    outline-offset: 3px;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1rem max(1.25rem, calc((100% - 1120px) / 2));
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 3px 16px rgba(14, 74, 105, 0.1);
+}
+
+.site-brand {
+    color: #0876a8;
+    font-size: 1.2rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.5rem 1.15rem;
+}
+
+.site-nav a,
+.site-footer a {
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem;
+}
+
+.hero-copy {
+    max-width: 35rem;
+}
+
+.eyebrow {
+    margin: 0 0 0.7rem;
+    color: #0876a8;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.bubble-title {
+    margin: 0;
+    color: #138bc8;
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    line-height: 0.98;
+    -webkit-text-stroke: 1px #fff;
+    text-shadow: 0 3px 0 #a9e5ff, 0 7px 0 #55b9e8, 0 11px 18px rgba(5, 85, 130, 0.22);
+}
+
+.hero-intro {
+    max-width: 32rem;
+    margin: 1.3rem 0 1.6rem;
+    color: #315d70;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    border-radius: 999px;
+    background: #0876a8;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 4px 0 #045176;
+}
+
+.button:hover {
+    background: #075d8c;
+}
+
+.hero-photo {
+    margin: 0;
+}
+
+.hero-photo img,
+.dive-photo img,
+.memory-card img {
+    display: block;
+    width: 100%;
+    border-radius: 1.5rem;
+    object-fit: cover;
+}
+
+.hero-photo img {
+    height: clamp(22rem, 48vw, 34rem);
+    box-shadow: 0 18px 40px rgba(5, 63, 94, 0.22);
+}
+
+.photo-caption,
+.dive-photo figcaption {
+    margin: 0.8rem 0 0;
+    color: #42697a;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.content-section {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem;
+    scroll-margin-top: 8rem;
+}
+
+.section-heading {
+    max-width: 46rem;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+h2,
+h3 {
+    color: #075d8c;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.section-heading h2,
+.memory-copy h2 {
+    margin: 0 0 0.8rem;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.section-heading > p:last-child,
+.memory-copy > p:not(.eyebrow) {
+    color: #315d70;
+    line-height: 1.7;
+}
+
+.adventure-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+.content-card,
+.memory-card {
+    border: 1px solid rgba(31, 130, 174, 0.16);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 30px rgba(5, 63, 94, 0.12);
+}
+
+.trip-notes {
+    padding: clamp(1.3rem, 4vw, 2rem);
+}
+
+.trip-notes h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.trip-notes ol,
+.trip-notes ul,
+.memory-copy ul {
+    padding-left: 1.4rem;
+}
+
+.trip-notes li,
+.memory-copy li {
+    margin: 0.55rem 0;
+    line-height: 1.6;
+}
+
+.trip-notes ul {
+    margin: 0.3rem 0 0.9rem;
+}
+
+.dive-photo {
+    margin: 0;
+    padding: 1rem;
+}
+
+.dive-photo img {
+    height: 22rem;
+}
+
+.dive-photo figcaption {
+    padding: 0 0.25rem 0.25rem;
+}
+
+.memories-section {
+    padding-top: 2rem;
+}
+
+.memory-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 3rem);
+    padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.memory-card img {
+    height: clamp(19rem, 42vw, 30rem);
+}
+
+.memory-copy {
+    padding: 1rem;
+}
+
+.embed-section {
+    padding-top: 2.5rem;
+}
+
+.embed-frame {
+    overflow: hidden;
+    border: 5px solid rgba(255, 255, 255, 0.85);
+    border-radius: 1.25rem;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(5, 63, 94, 0.15);
+}
+
+.embed-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-frame {
+    width: min(100%, 850px);
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+}
+
+.weather-note {
+    max-width: 52rem;
+    margin: 0 auto 1.5rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid #0876a8;
+    border-radius: 0.6rem;
+    background: rgba(255, 255, 255, 0.8);
+    color: #315d70;
+    line-height: 1.7;
+}
+
+.weather-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.weather-panel {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid rgba(31, 130, 174, 0.16);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 30px rgba(5, 63, 94, 0.12);
+}
+
+.weather-panel h3 {
+    margin: 0 0 0.6rem;
+}
+
+.weather-panel > p {
+    min-height: 3.4rem;
+    color: #315d70;
+    line-height: 1.6;
+}
+
+.weather-frame,
+.tableau-frame {
+    height: 520px;
+}
+
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+    padding: 2rem 1.5rem;
+    background: #d3f2fc;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+
+    .site-nav {
+        justify-content: flex-start;
+    }
+
+    .hero,
+    .adventure-grid,
+    .memory-card,
+    .weather-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding-top: 3rem;
+    }
+
+    .hero-photo img {
+        height: min(110vw, 34rem);
+    }
+
+    .dive-photo img {
+        height: min(80vw, 28rem);
+    }
+
+    .memory-card img {
+        height: min(90vw, 32rem);
+    }
+
+    .weather-frame,
+    .tableau-frame {
+        height: 460px;
+    }
+}
